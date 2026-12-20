@@ -97,7 +97,7 @@ class OldAlbumDerbyTestDatabaseTest {
         // Since no exceptions are thrown this will log error both on
         // updating the schema and when inserting additional data
         var logmessages = logservice.getLogmessages();
-        assertEquals(2, logmessages.size());
+        assertThat(logmessages).hasSize(2);
         assertThat(logmessages.get(0)).startsWith("[ERROR] Error updating schema of oldalbum derby test database");
         assertThat(logmessages.get(1)).startsWith("[ERROR] Error populating oldalbum derby test database with additional dummy data after schema update");
     }
