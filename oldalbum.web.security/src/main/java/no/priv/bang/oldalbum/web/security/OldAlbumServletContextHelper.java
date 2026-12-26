@@ -1,5 +1,6 @@
+package no.priv.bang.oldalbum.web.security;
 /*
- * Copyright 2020-2021 Steinar Bang
+ * Copyright 2020-2026 Steinar Bang
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -13,11 +14,10 @@
  * See the License for the specific language governing permissions and limitations
  * under the License.
  */
-package no.priv.bang.oldalbum.web.security;
 
 import org.osgi.service.component.annotations.Component;
-import org.osgi.service.http.context.ServletContextHelper;
-import org.osgi.service.http.whiteboard.propertytypes.HttpWhiteboardContext;
+import org.osgi.service.servlet.context.ServletContextHelper;
+import org.osgi.service.servlet.whiteboard.propertytypes.HttpWhiteboardContext;
 
 @Component(service=ServletContextHelper.class, immediate=true)
 @HttpWhiteboardContext(name = "oldalbum", path = "/oldalbum")
