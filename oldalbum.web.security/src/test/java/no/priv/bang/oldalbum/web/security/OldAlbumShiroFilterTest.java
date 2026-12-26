@@ -91,7 +91,7 @@ class OldAlbumShiroFilterTest {
         var filterChain = new MockFilterChain();
         var slidesResponse1 = new MockHttpServletResponse();
         filter.doFilter(slidesRequest, slidesResponse1, filterChain);
-        assertEquals(200, slidesResponse1.getStatusCode(), "Expect redirect to /login");
+        assertEquals(200, slidesResponse1.getStatusCode(), "Expect access allowed");
         var bergliaResponse1 = new MockHttpServletResponse();
         filter.doFilter(bergliaRequest, bergliaResponse1, filterChain);
         assertEquals(200, bergliaResponse1.getStatusCode(), "Expect access allowed");
