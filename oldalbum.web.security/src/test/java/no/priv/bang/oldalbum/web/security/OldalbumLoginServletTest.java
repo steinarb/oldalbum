@@ -136,7 +136,6 @@ class OldalbumLoginServletTest extends ShiroTestBase {
         request.setContextPath("/oldalbum");
         request.setServletPath("/auth");
         request.setContentType(contenttype);
-        request.addHeader("Content-Type", contenttype);
         request.addCookie(new Cookie("NSREDIRECT", originalUrl));
         request.addHeader("Cookie", "NSREDIRECT=" + originalUrl);
         request.setSession(session);

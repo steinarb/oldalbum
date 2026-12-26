@@ -61,8 +61,7 @@ class PagesServletTest extends ShiroTestBase {
         var contenttype = MediaType.APPLICATION_FORM_URLENCODED;
         return buildRequest(resource)
             .setMethod("POST")
-            .setContentType(contenttype)
-            .addHeader("Content-Type", contenttype);
+            .setContentType(contenttype);
     }
 
     private MockHttpServletRequest buildRequest(String resource) {
