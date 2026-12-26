@@ -2,9 +2,9 @@ package no.priv.bang.oldalbum.web.frontend;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.glassfish.jersey.server.ServerProperties.PROVIDER_PACKAGES;
-import javax.servlet.ServletConfig;
-import javax.ws.rs.core.MediaType;
-import javax.ws.rs.core.UriBuilder;
+import jakarta.servlet.ServletConfig;
+import jakarta.ws.rs.core.MediaType;
+import jakarta.ws.rs.core.UriBuilder;
 
 import org.junit.jupiter.api.Test;
 

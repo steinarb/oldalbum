@@ -21,8 +21,8 @@ import static org.mockito.Mockito.*;
 
 import java.net.URI;
 
-import javax.servlet.http.HttpSession;
-import javax.ws.rs.InternalServerErrorException;
+import jakarta.servlet.http.HttpSession;
+import jakarta.ws.rs.InternalServerErrorException;
 import org.apache.shiro.authc.AuthenticationException;
 import org.apache.shiro.authc.ExcessiveAttemptsException;
 import org.apache.shiro.util.ThreadContext;

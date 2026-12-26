@@ -15,7 +15,7 @@ package no.priv.bang.oldalbum.web.api;
  * under the License.
  */
 
-import javax.servlet.Servlet;
+import jakarta.servlet.Servlet;
 import org.osgi.service.component.annotations.Activate;
 import org.osgi.service.component.annotations.Component;
 import org.osgi.service.component.annotations.Reference;

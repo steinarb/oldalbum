@@ -35,7 +35,7 @@ import no.priv.bang.oldalbum.services.ReloadableShiroFilter;
 
 import static org.osgi.service.http.whiteboard.HttpWhiteboardConstants.*;
 
-import javax.servlet.Filter;
+import jakarta.servlet.Filter;
 
 @Component(service= {Filter.class, ReloadableShiroFilter.class}, immediate=true)
 @HttpWhiteboardContextSelect("(" + HTTP_WHITEBOARD_CONTEXT_NAME + "=oldalbum)")

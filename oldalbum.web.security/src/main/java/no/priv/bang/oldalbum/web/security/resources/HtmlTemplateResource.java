@@ -1,6 +1,6 @@
 package no.priv.bang.oldalbum.web.security.resources;
 /*
- * Copyright 20242-026 Steinar Bang
+ * Copyright 2024-2026 Steinar Bang
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -18,7 +18,7 @@ package no.priv.bang.oldalbum.web.security.resources;
 import java.io.IOException;
 import java.io.InputStream;
 
-import javax.ws.rs.InternalServerErrorException;
+import jakarta.ws.rs.InternalServerErrorException;
 
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;

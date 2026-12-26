@@ -15,16 +15,16 @@ package no.priv.bang.oldalbum.web.frontend;
  * under the License.
  */
 
-import javax.servlet.Servlet;
-import javax.servlet.http.Cookie;
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpServletResponse;
-import javax.ws.rs.core.UriBuilder;
+import jakarta.servlet.Servlet;
+import jakarta.servlet.http.Cookie;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import jakarta.ws.rs.core.UriBuilder;
 
 import static java.lang.String.format;
 import static java.util.List.of;
 import static java.util.Optional.ofNullable;
-import static javax.servlet.http.HttpServletResponse.*;
+import static jakarta.servlet.http.HttpServletResponse.*;
 
 import org.apache.shiro.SecurityUtils;
 import org.jsoup.Jsoup;
